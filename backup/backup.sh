@@ -97,6 +97,10 @@ $RESTIC backup \
   /home/bloster/Hosting/Media/ \
   /home/bloster/Hosting/Torgal/.env \
   /home/bloster/Hosting/Hideaway/.env \
+  /home/bloster/Hosting/Sillon/data/ \
+  /home/bloster/Hosting/Sillon/.env \
+  /home/bloster/Hosting/Sillon/compose.yaml \
+  /home/bloster/Hosting/Sillon/Dockerfile \
   /home/bloster/Hosting/HomeAssistant/docker-compose.yml \
   /home/bloster/Hosting/Syncthing/docker-compose.yml \
   /home/bloster/Hosting/Vaultwarden/docker-compose.yml \
